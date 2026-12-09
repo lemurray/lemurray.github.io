@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Lucas Murray | Data Storytelling & Campaign Consulting</title>
+<style>
+:root{--bg:#faf8f4;--card:#fff;--ink:#1d2433;--mute:#5d6678;--acc:#c2410c;--acc2:#1e3a8a;--line:#e5e0d6;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#14171f;--card:#1d2230;--ink:#eef0f5;--mute:#a3acbf;--acc:#fb923c;--acc2:#93b4ff;--line:#2d3446;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#14171f;--card:#1d2230;--ink:#eef0f5;--mute:#a3acbf;--acc:#fb923c;--acc2:#93b4ff;--line:#2d3446;color-scheme:dark}
+*{box-sizing:border-box}html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Georgia,"Times New Roman",serif}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
+header{position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);border-bottom:1px solid var(--line);z-index:9}
+.bar{max-width:940px;margin:auto;padding:14px 20px;display:flex;flex-wrap:wrap;gap:10px 24px;align-items:center;justify-content:space-between}
+.logo{font-weight:700;font-size:19px}
+nav{display:flex;gap:18px;flex-wrap:wrap;font-family:system-ui,Arial,sans-serif;font-size:15px}
+nav a{color:var(--mute);text-decoration:none;border-bottom:2px solid transparent}
+nav a.on,nav a:hover{color:var(--ink);border-color:var(--acc)}
+main{max-width:940px;margin:auto;padding:36px 20px 60px}
+.view{display:none}.view.on{display:block}
+h1{font-size:clamp(30px,6vw,50px);line-height:1.12;margin:0 0 14px}
+h2{font-size:26px;margin:30px 0 8px}h3{margin:0 0 6px;font-size:20px}
+.kick{font-family:system-ui,Arial,sans-serif;text-transform:uppercase;letter-spacing:.12em;font-size:12px;color:var(--acc);font-weight:700}
+.lede{font-size:20px;color:var(--mute);max-width:660px}
+.btn{display:inline-block;margin:10px 10px 0 0;padding:10px 18px;border-radius:8px;background:var(--acc2);color:#fff;text-decoration:none;font-family:system-ui,Arial,sans-serif;font-size:15px}
+:root[data-theme="dark"] .btn{color:#0b1020}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .btn{color:#0b1020}}
+.btn.alt{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px;margin-top:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px;margin-top:16px}
+.grid .card{margin-top:0}
+.card p{margin:6px 0;color:var(--mute);font-size:16px}
+.tag{display:inline-block;font-family:system-ui,Arial,sans-serif;font-size:12px;padding:2px 9px;border:1px solid var(--line);border-radius:99px;margin:8px 6px 0 0;color:var(--mute)}
+.meta{font-family:system-ui,Arial,sans-serif;font-size:13px;color:var(--acc);font-weight:600}
+.proj ul,.card ul{margin:8px 0 0;padding-left:20px;color:var(--mute);font-size:16px}
+.proj b.l{color:var(--ink);font-family:system-ui,Arial,sans-serif;font-size:13px;text-transform:uppercase;letter-spacing:.06em}
+table{width:100%;border-collapse:collapse;font-family:system-ui,Arial,sans-serif;font-size:15px}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--mute);font-weight:600}
+.scroll{overflow-x:auto}
+.chart{width:100%;height:auto;max-width:100%}
+.note{font-family:system-ui,Arial,sans-serif;font-size:13px;color:var(--mute)}
+blockquote{border-left:3px solid var(--acc);margin:18px 0;padding:2px 16px;color:var(--mute);font-style:italic}
+footer{border-top:1px solid var(--line);text-align:center;padding:24px;font-family:system-ui,Arial,sans-serif;font-size:13px;color:var(--mute)}
+</style>
+</head>
+<body>
+<header><div class="bar"><div class="logo">Lucas Murray <span style="color:var(--acc)">/</span> Consulting</div>
+<nav><a href="#home">Home</a><a href="#about">About me</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#reflections">Reflections</a><a href="#contact">Contact</a></nav></div></header>
+<main>
+
+<section class="view" id="v-home">
+<div class="kick">Data science student · campaign and communication projects</div>
+<h1>I turn public data into messages people can check, trust and act on.</h1>
+<p class="lede">I study data science and build awareness campaigns from real statistics: proposals, charts, social posts and press materials. I am looking for an internship or entry-level role in analytics, research or communications.</p>
+<a class="btn" href="#projects">See my projects</a><a class="btn alt" href="#contact">Get in touch</a>
+<h2>Why this portfolio exists</h2>
+<div class="grid">
+<div class="card"><h3>My goal</h3><p>To land an analytics or research internship where I can pair data work with clear writing.</p></div>
+<div class="card"><h3>Who it’s for</h3><p>Hiring managers, nonprofit teams and community organizations that need evidence turned into plain language.</p></div>
+<div class="card"><h3>What you’ll find</h3><p>Four coursework projects from WRIT 2202, each with my role, the tools used and what I changed after feedback.</p></div>
+</div>
+<p class="note" style="margin-top:20px">All projects here are coursework. Budgets and targets are proposal figures, not funded programs.</p>
+</section>
+
+<section class="view" id="v-about">
+<div class="kick">About me</div><h1>Careful with numbers, direct with words.</h1>
+<p>I’m a data science student in Newmarket, Ontario. I care about one thing in my work: a statistic should still make sense once someone asks where it came from and what it leaves out.</p>
+<div class="grid">
+<div class="card"><h3>How I work</h3><p>I start from primary sources, write the plain-language version first, and check every figure against its source before it goes on a slide.</p></div>
+<div class="card"><h3>What I look for</h3><p>Roles with real data, a team that gives direct feedback, and chances to present findings to non-experts.</p></div>
+</div>
+</section>
+
+<section class="view" id="v-projects">
+<div class="kick">Projects</div><h1>Selected coursework</h1>
+<p class="lede">Completed in WRIT 2202 with partners. No awards claimed.</p>
+
+<div class="card proj"><div class="meta">WRIT 2202 · Group proposal · Course project</div><h3>“Unplug to Reconnect: Take Back Your Feed”</h3>
+<p>A nine-month youth digital-wellness proposal, written for a board of directors.</p>
+<ul><li><b class="l">Proposal figures:</b> $192,500 budget (course proposal, not a funded program), 12 pilot schools, about 1,500 students</li>
+<li><b class="l">Tools:</b> Word, Excel, source research (Gallup, CDC, Pew, Surgeon General)</li>
+<li><b class="l">What I changed after feedback:</b> added a risk table and “linked to, not causes” wording to avoid overclaiming</li></ul>
+<span class="tag">Proposal writing</span><span class="tag">Budgeting</span><span class="tag">Risk planning</span></div>
+
+<div class="card proj"><div class="meta">WRIT 2202 · Individual assignment</div><h3>Flip the Narrative: “Teens Are Fine”</h3>
+<p>A deliberately misleading post and write-up, built from the proposal’s real data, to show how framing changes a message.</p>
+<ul><li><b class="l">Techniques annotated:</b> flipped framing, rescaled stats, selective caveats, axis choice</li>
+<li><b class="l">What I changed after review:</b> traced each number to its source and corrected an overstatement (“tried cutting back” had become “cut back”)</li></ul>
+<span class="tag">Data ethics</span><span class="tag">Source auditing</span></div>
+
+<div class="card proj"><div class="meta">WRIT 2202 · Peer review (Kritik)</div><h3>Peer Review Series</h3>
+<p>Scored and gave written feedback on more than ten classmates’ narratives, campaigns and portfolios.</p>
+<ul><li><b class="l">Method:</b> six criteria, one named strength or weakness, one concrete fix per submission</li>
+<li><b class="l">Examples caught:</b> a safety poster contradicting its own website, and a chart/poster mismatch (57% vs. 58%)</li></ul>
+<span class="tag">Quality assurance</span><span class="tag">Feedback</span></div>
+
+<div class="card proj"><div class="meta">WRIT 2202 · Final deliverable</div><h3>Campaign Press Kit and Slide Deck</h3>
+<p>A 10-slide presentation with nine cited sources, speaker notes and a full script, built from the proposal.</p>
+<ul><li><b class="l">Features:</b> charts with honest 0–100% axes, text descriptions, Canadian data added from Statistics Canada</li>
+<li><b class="l">What I changed after feedback:</b> added more visuals for statistics and a risks slide</li></ul>
+<span class="tag">Presenting</span><span class="tag">Data visualization</span></div>
+
+<h2>Sample visual from the proposal</h2>
+<div class="card scroll"><svg class="chart" viewBox="0 0 700 270" role="img" aria-label="Bar chart of teen statistics: 51% spend 4+ hours daily on social media, 46% feel worse about body image, 45% say they spend too much time, 44% have tried cutting back, about 25% get 8+ hours of sleep" xmlns="http://www.w3.org/2000/svg" font-family="system-ui,Arial,sans-serif" font-size="13" fill="currentColor">
+<g stroke="currentColor" stroke-opacity=".2"><line x1="260" y1="0" x2="260" y2="235"/><line x1="480" y1="0" x2="480" y2="235"/><line x1="700" y1="0" x2="700" y2="235"/></g>
+<g text-anchor="end"><text x="250" y="30">4+ hours a day [1]</text><text x="250" y="76">Worse body image [3]</text><text x="250" y="122">Spend too much time [4]</text><text x="250" y="168">Tried cutting back [4]</text><text x="250" y="214">8+ hours of sleep [2]</text></g>
+<rect x="260" y="12" width="224" height="26" fill="#c2410c"/><rect x="260" y="58" width="202" height="26" fill="#1e3a8a"/><rect x="260" y="104" width="198" height="26" fill="#1e3a8a"/><rect x="260" y="150" width="194" height="26" fill="#1e3a8a"/><rect x="260" y="196" width="110" height="26" fill="#1e3a8a"/>
+<g font-weight="700"><text x="490" y="30">51%</text><text x="468" y="76">46%</text><text x="464" y="122">45%</text><text x="460" y="168">44%</text><text x="376" y="214">about 25%</text></g>
+<g text-anchor="middle"><text x="260" y="256">0%</text><text x="480" y="256">50%</text><text x="690" y="256">100%</text></g></svg>
+<p class="note">Share of teens. Sources: [1] Gallup, [2] CDC YRBSS, [3] U.S. Surgeon General, [4] Pew Research Center (2025). These show association, not cause.</p></div>
+</section>
+
+<section class="view" id="v-skills">
+<div class="kick">Skills</div><h1>Skills, with evidence</h1>
+<div class="card scroll"><table>
+<tr><th>Skill</th><th>Evidence</th><th>Level</th></tr>
+<tr><td>Source checking</td><td>9 sources cited and traced across the slide deck; corrected 1 overstated claim in my own work</td><td>Strong</td></tr>
+<tr><td>Proposal and campaign writing</td><td>1 proposal, 1 press kit, 1 16-slide deck, 1 full script</td><td>Strong</td></tr>
+<tr><td>Peer review and feedback</td><td>10+ submissions scored on six criteria, plus feedback on feedback</td><td>Strong</td></tr>
+<tr><td>Data visualization</td><td>5 charts built, each with a source line and text description</td><td>Developing</td></tr>
+</table></div>
+<p class="note" style="margin-top:14px">Levels are my own assessment. Counts come from coursework only, and I’ll add outside experience as I gain it.</p>
+</section>
+
+<section class="view" id="v-reflections">
+<div class="kick">Reflections</div><h1>What I learned in WRIT 2202</h1>
+<div class="card"><h3>1. Keep the claim as strong as the evidence</h3>
+<p><b>Example:</b> my first post turned “44% have tried cutting back” into “have cut back.” I caught it while tracing sources and corrected it.</p></div>
+<div class="card"><h3>2. Check that every piece matches the others</h3>
+<p><b>Example:</b> in peer review I saw a poster that contradicted its own website. I now compare every number across slides, posts and scripts before sending.</p></div>
+<div class="card"><h3>3. Good feedback names one fix</h3>
+<p><b>Example:</b> reviewers who pointed to a specific section helped me most. I now name one strength and one fix in every review.</p></div>
+<blockquote>If a number only covers one group, one place or one year, say so on the page.</blockquote>
+<p>Next, I want to practice building local baselines, so a campaign rests on the community it serves.</p>
+</section>
+
+<section class="view" id="v-contact">
+<div class="kick">Contact</div><h1>Let’s work together.</h1>
+<p class="lede">Open to internships, research assistant roles and volunteer data projects.</p>
+<div class="card"><p><strong>Email:</strong><span>lucasm05@my.yorku.ca</span></p><p><strong>LinkedIn: Lucas Murray</strong><span><linkedin.com/in/LucasMurray</span></p><p><strong>Location:</strong> Toronto, Ontario (remote friendly)</p></div>
+</section>
+
+</main>
+<footer>© 2026 Lucas Murray</footer>
+<script>
+(function(){
+var ids=["home","about","projects","skills","reflections","contact"];
+function show(h){if(ids.indexOf(h)<0)h="home";
+ids.forEach(function(i){document.getElementById("v-"+i).classList.toggle("on",i===h)});
+var l=document.querySelectorAll("nav a");
+for(var k=0;k<l.length;k++){l[k].classList.toggle("on",l[k].getAttribute("href")==="#"+h)}
+window.scrollTo(0,0);
+}
+document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(!a)return;e.preventDefault();var h=a.getAttribute("href").slice(1);show(h);try{history.replaceState(null,"","#"+h)}catch(x){}});
+window.addEventListener("hashchange",function(){show((location.hash||"").slice(1))});
+show((location.hash||"").slice(1));
+})();
+</script>
+</body>
+</html>
